@@ -6,4 +6,29 @@ Frostを利用している全ての開発者は、FrostのAPIを利用するこ�
 - 認可コード・グラント
 
 ## 認可コード・グラント
+
+### 1. 連携アプリを自分で作成、または他の人の連携アプリを利用
+
+連携アプリを自分で作成する場合は、開発者センターから作成します。
+
+https://frost-social.ml/dev
+
+他の人の連携アプリを利用する場合は、その連携アプリ作成者にclient_id、利用可能なscope、redirect_uriを聞いてください。
+
+### 2. 認可ページのURLを組み立てて、ブラウザで開く
+
+`GET https://frost-social.ml/oauth/authorize`
+
+#### クエリ文字列
+パラメータ|概要
+---------|----
+response_type | `code` 認可コードを示す値。
+client_id | 連携アプリのIDを指定。
+scope | 利用したいAPIのスコープを指定。連携アプリがそのスコープを所持している必要があります。
+redirect_uri | 認可後リダイレクトするURLを指定。
+
+### コードとトークンの交換
+
+`POST https://resource-provider.jp/oauth/token`
+
 [執筆中...]

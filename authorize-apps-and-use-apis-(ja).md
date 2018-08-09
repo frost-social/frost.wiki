@@ -29,6 +29,6 @@ redirect_uri | 認可後リダイレクトするURLを指定。
 
 ### コードとトークンの交換
 
-`POST https://resource-provider.jp/oauth/token`
+`POST https://frost-social.ml/oauth/token`
 
 [執筆中...]

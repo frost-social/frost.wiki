@@ -34,10 +34,10 @@ redirect_uri | 認可後リダイレクトするURLを指定。
 #### パラメータ
 パラメータ名|内容
 --|--
-client_id|連携アプリのIDを指定。
-client_secret|
-grant_type|`authorization_code` 固定値。
-code|認可コードを指定。
-redirect_uri|上で利用した同じURLを指定。
+client_id | 連携アプリのIDを指定。
+client_secret | 連携アプリのsecretを指定。
+grant_type | `authorization_code` 固定値。
+code | 認可コードを指定。
+redirect_uri | 上で利用した同じURLを指定。
 
 [執筆中...]
